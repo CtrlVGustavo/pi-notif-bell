@@ -1,0 +1,7 @@
+{
+	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
+	"name": "gdcv.session-bell",
+	"version": "0.1.0",
+	"title": "Session Bell",
+	"description": "Opt in to a desktop notification when a Pi Roam session finishes."
+}
