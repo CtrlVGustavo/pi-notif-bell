@@ -44,7 +44,7 @@ it("sends once after enabling, even after releasing the switch, and stops when d
 		await rm(dir, { recursive: true, force: true });
 	});
 	// Avoid nesting the test server's built-in plugins inside the plugin under test.
-	const plugin = join(dir, "session-bell");
+	const plugin = join(dir, "pi-roam-notif-bell");
 	await mkdir(plugin);
 	for (const name of [
 		"package.json",

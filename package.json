@@ -1,5 +1,5 @@
 {
-	"name": "gdcv-session-bell",
+	"name": "pi-roam-notif-bell",
 	"version": "0.1.0",
 	"type": "module",
 	"exports": {
@@ -30,7 +30,7 @@
 	"description": "Opt-in Linux desktop notifications for individual Pi Roam sessions.",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/CtrlVGustavo/pi-session-bell.git"
+		"url": "git+https://github.com/CtrlVGustavo/pi-roam-notif-bell.git"
 	},
 	"overrides": {
 		"semver": "7.8.6"
