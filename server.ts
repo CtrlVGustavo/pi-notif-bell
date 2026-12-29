@@ -127,7 +127,7 @@ async function monitor(session: SessionId, root: Ctx<PiRoamPrincipal>, ctx: Cont
 						// execFile errors may include the session title in the command line.
 						if (!ctx.abortSignal?.aborted)
 							reportError(
-								"Pi Roam Notif Bell: desktop notification failed",
+								"Pi Notif Bell: desktop notification failed",
 								new Error("Check notify-send and desktop session access"),
 								ctx,
 							);
@@ -140,7 +140,7 @@ async function monitor(session: SessionId, root: Ctx<PiRoamPrincipal>, ctx: Cont
 			}
 		} catch (error) {
 			if (ctx.abortSignal?.aborted) return;
-			if (!isChordError(error, "forbidden")) reportError("Pi Roam Notif Bell: activity watch failed", error, ctx);
+			if (!isChordError(error, "forbidden")) reportError("Pi Notif Bell: activity watch failed", error, ctx);
 		}
 		// An archived workspace is unavailable until restored.
 		try {

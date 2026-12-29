@@ -1,6 +1,7 @@
 {
-	"name": "pi-roam-notif-bell",
+	"name": "pi-notif-bell",
 	"version": "0.1.0",
+	"license": "MIT",
 	"type": "module",
 	"exports": {
 		"./contract": "./contract.ts"
@@ -30,7 +31,7 @@
 	"description": "Opt-in Linux desktop notifications for individual Pi Roam sessions.",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/CtrlVGustavo/pi-roam-notif-bell.git"
+		"url": "git+https://github.com/CtrlVGustavo/pi-notif-bell.git"
 	},
 	"overrides": {
 		"semver": "7.8.6"
